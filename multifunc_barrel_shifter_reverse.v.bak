@@ -1,0 +1,8 @@
+module multifunc_barrel_shifter_reverse(
+	input wire [7:0] a,
+	input wire [2:0] amt,
+	input wire lr,
+	output wire y
+);
+
+endmodule	
